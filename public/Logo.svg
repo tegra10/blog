@@ -1,0 +1,19 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Fond arrondi dégradé -->
+  <rect width="200" height="200" rx="40" fill="url(#paint0_linear)" />
+  
+  <!-- Symbole de Code (Balises) -->
+  <path d="M60 70L30 100L60 130" stroke="white" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M140 70L170 100L140 130" stroke="white" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- Éclair Central -->
+  <path d="M110 50L85 110H115L90 155" stroke="#60A5FA" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Définition du dégradé (Bleu tech/Indigo) -->
+  <defs>
+    <linearGradient id="paint0_linear" x1="0" y1="0" x2="200" y2="200" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1E293B"/>
+      <stop offset="1" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+</svg>
